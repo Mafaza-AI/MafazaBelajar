@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF4E7"/>
+      <stop offset="100%" stop-color="#F5E1C8"/>
+    </linearGradient>
+    <pattern id="kawung" width="48" height="48" patternUnits="userSpaceOnUse">
+      <circle cx="24" cy="24" r="10" fill="none" stroke="#B45309" stroke-width="1.2" opacity="0.14"/>
+      <circle cx="0" cy="0" r="10" fill="none" stroke="#B45309" stroke-width="1.2" opacity="0.14"/>
+      <circle cx="48" cy="0" r="10" fill="none" stroke="#B45309" stroke-width="1.2" opacity="0.14"/>
+      <circle cx="0" cy="48" r="10" fill="none" stroke="#B45309" stroke-width="1.2" opacity="0.14"/>
+      <circle cx="48" cy="48" r="10" fill="none" stroke="#B45309" stroke-width="1.2" opacity="0.14"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#kawung)"/>
+  <circle cx="400" cy="305" r="215" fill="#FFFBEB" opacity="0.72"/>
+  <!-- Lontar / traditional manuscript scroll -->
+  <g transform="translate(175, 165)">
+    <rect x="0" y="25" width="450" height="250" rx="18" fill="#FFFDF7" stroke="#92400E" stroke-width="4"/>
+    <rect x="-18" y="14" width="36" height="272" rx="14" fill="#B45309" stroke="#78350F" stroke-width="3"/>
+    <rect x="432" y="14" width="36" height="272" rx="14" fill="#B45309" stroke="#78350F" stroke-width="3"/>
+    <!-- Decorative script lines representing Aksara Nusantara -->
+    <path d="M58 95 Q80 68, 102 95 T146 95 T190 95" fill="none" stroke="#78350F" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M225 95 Q245 70, 265 95 Q285 118, 305 95 Q325 70, 345 95 Q365 118, 385 95" fill="none" stroke="#78350F" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M58 152 Q78 128, 98 152 T138 152 M162 152 Q185 128, 208 152 T254 152 T300 152" fill="none" stroke="#92400E" stroke-width="4" stroke-linecap="round" opacity="0.88"/>
+    <path d="M58 208 Q82 184, 106 208 T154 208 M182 208 Q208 184, 234 208 T286 208" fill="none" stroke="#B45309" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+    <circle cx="366" cy="208" r="18" fill="#D97706" opacity="0.22"/>
+    <circle cx="366" cy="208" r="8" fill="#B45309"/>
+  </g>
+  <!-- Bamboo quill pen -->
+  <g transform="translate(565, 340) rotate(-32)">
+    <path d="M0 -130 C30 -90, 28 -25, 0 28 C-24 -25, -26 -90, 0 -130 Z" fill="#D97706" opacity="0.85"/>
+    <line x1="0" y1="-125" x2="0" y2="95" stroke="#78350F" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-4 92 L0 112 L4 92 Z" fill="#451A03"/>
+  </g>
+  <rect x="34" y="34" width="168" height="34" rx="8" fill="#92400E" opacity="0.1"/>
+  <text x="118" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6" fill="#78350F">BAHASA DAERAH</text>
+</svg>

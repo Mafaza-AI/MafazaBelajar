@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  --color-white: #0b1224;
+  --color-zinc-50: #0e162b;
+  --color-zinc-100: #141d35;
+  --color-zinc-200: #1e2a44;
+  --color-zinc-300: #2d3b5c;
+  --color-zinc-400: #6b7a99;
+  --color-zinc-500: #8c9ab5;
+  --color-zinc-600: #aab6cd;
+  --color-zinc-700: #c5cee0;
+  --color-zinc-800: #d8dfed;
+  --color-zinc-900: #e8edf7;
+  --color-zinc-950: #f4f7fc;
+  --color-red-50: #2a1218;
+  --color-red-100: #2a1218;
+  --color-red-200: #5c2430;
+  --color-red-700: #fca5a5;
+  --color-red-800: #fca5a5;
+  --color-red-900: #fca5a5;
+  --color-red-950: #fca5a5;
+  --color-amber-50: #2a200c;
+  --color-amber-100: #2a200c;
+  --color-amber-200: #5c4618;
+  --color-amber-700: #fcd34d;
+  --color-amber-800: #fcd34d;
+  --color-amber-900: #fcd34d;
+  --color-amber-950: #fcd34d;
+  --color-emerald-50: #0c241c;
+  --color-emerald-100: #0c241c;
+  --color-emerald-200: #1c4d3c;
+  --color-emerald-700: #6ee7b7;
+  --color-emerald-800: #6ee7b7;
+  --color-emerald-900: #6ee7b7;
+  --color-emerald-950: #6ee7b7;
+  --color-blue-50: #0f1b33;
+  --color-blue-100: #0f1b33;
+  --color-blue-200: #24385f;
+  --color-blue-700: #93c5fd;
+  --color-blue-800: #93c5fd;
+  --color-blue-900: #93c5fd;
+  --color-blue-950: #93c5fd;
+  --font-display: "Segoe UI", system-ui, sans-serif;
+  --font-serif: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #070b16;
+    color: #e8edf7;
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #f5c451;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: #070b16;
+  color: #e8edf7;
+}
+
+/* judul ringkas seperti acuan */
+h1 {
+  font-size: 1.5rem !important;
+  line-height: 1.3 !important;
+}
+
+h1 * {
+  font-family: inherit !important;
+  font-style: normal !important;
+}
+
+/* pilihan bersegmen turun baris di kolom sempit */
+[class*="bg-zinc-100"][class*="p-1"] {
+  flex-wrap: wrap;
+}
+
+/* kontrol formulir seragam */
+select,
+input:not([type="checkbox"]):not([type="range"]) {
+  min-height: 2.5rem;
+}
+
+select:hover,
+input:not([type="checkbox"]):not([type="range"]):hover {
+  border-color: #f5c451;
+}
+
+.teks-emas {
+  background: linear-gradient(180deg, #fff6c2 0%, #ffd65a 40%, #e0a81f 68%, #ffe58a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 0 #9a6b0a) drop-shadow(0 2px 0 #6b4a05) drop-shadow(0 3px 3px rgba(0, 0, 0, 0.55));
+}

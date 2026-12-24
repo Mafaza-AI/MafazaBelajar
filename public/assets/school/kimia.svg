@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECFEFF"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+    <linearGradient id="liq1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="liq2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Molecular hexagonal network backdrop -->
+  <g stroke="#0F766E" stroke-width="2.5" fill="none" opacity="0.2">
+    <polygon points="590,110 640,140 640,198 590,228 540,198 540,140"/>
+    <polygon points="640,198 690,228 690,286 640,316 590,286 590,228"/>
+    <line x1="590" y1="110" x2="590" y2="75"/>
+    <circle cx="590" cy="70" r="8" fill="#0F766E"/>
+    <circle cx="690" cy="228" r="8" fill="#0F766E"/>
+  </g>
+  <!-- Lab bench -->
+  <rect x="90" y="458" width="620" height="20" rx="8" fill="#0F766E" opacity="0.2"/>
+  <!-- Erlenmeyer flask -->
+  <g transform="translate(265, 165)">
+    <path d="M52 145 L18 265 Q10 292 38 292 L172 292 Q200 292 192 265 L158 145 Z" fill="#FFFFFF" opacity="0.65"/>
+    <path d="M36 205 L18 265 Q10 292 38 292 L172 292 Q200 292 192 265 L174 205 Z" fill="url(#liq1)"/>
+    <path d="M78 0 L78 100 L18 265 Q10 292 38 292 L172 292 Q200 292 192 265 L132 100 L132 0" fill="none" stroke="#134E4A" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="68" y="-8" width="74" height="16" rx="8" fill="#134E4A"/>
+    <circle cx="88" cy="252" r="10" fill="#A5F3FC" opacity="0.8"/>
+    <circle cx="132" cy="232" r="7" fill="#A5F3FC" opacity="0.8"/>
+    <circle cx="106" cy="176" r="8" fill="#22D3EE" opacity="0.6"/>
+    <circle cx="116" cy="142" r="6" fill="#06B6D4" opacity="0.5"/>
+  </g>
+  <!-- Round bottom flask -->
+  <g transform="translate(495, 252)">
+    <circle cx="72" cy="134" r="72" fill="#FFFFFF" opacity="0.7"/>
+    <path d="M6 150 A72 72 0 0 0 138 150 Z" fill="url(#liq2)"/>
+    <circle cx="72" cy="134" r="72" fill="none" stroke="#134E4A" stroke-width="5"/>
+    <rect x="52" y="12" width="40" height="58" fill="#FFFFFF" opacity="0.6"/>
+    <line x1="52" y1="12" x2="52" y2="70" stroke="#134E4A" stroke-width="5"/>
+    <line x1="92" y1="12" x2="92" y2="70" stroke="#134E4A" stroke-width="5"/>
+    <rect x="44" y="4" width="56" height="14" rx="7" fill="#134E4A"/>
+    <circle cx="62" cy="176" r="7" fill="#FEF3C7" opacity="0.85"/>
+    <circle cx="90" cy="166" r="5" fill="#FEF3C7" opacity="0.85"/>
+  </g>
+  <!-- Test tube -->
+  <g transform="translate(178, 286)">
+    <rect x="0" y="0" width="38" height="172" rx="19" fill="#FFFFFF" opacity="0.75" stroke="#134E4A" stroke-width="4.5"/>
+    <path d="M4 90 L34 90 L34 153 A15 15 0 0 1 4 153 Z" fill="#10B981"/>
+    <rect x="-6" y="-4" width="50" height="12" rx="6" fill="#134E4A"/>
+  </g>
+  <rect x="34" y="34" width="110" height="34" rx="8" fill="#134E4A" opacity="0.1"/>
+  <text x="89" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6" fill="#134E4A">KIMIA</text>
+</svg>

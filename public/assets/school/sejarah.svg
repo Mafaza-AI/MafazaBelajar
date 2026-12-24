@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="55%" stop-color="#FED7AA"/>
+      <stop offset="100%" stop-color="#FDBA74"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Warm setting sun behind temple -->
+  <circle cx="400" cy="285" r="145" fill="#FFFBEB" opacity="0.72"/>
+  <!-- Ground horizon -->
+  <rect x="0" y="458" width="800" height="142" fill="#7C2D12" opacity="0.22"/>
+  <!-- Stepped classical Indonesian temple (Candi) silhouette -->
+  <g fill="#78350F">
+    <rect x="138" y="422" width="524" height="38" rx="4"/>
+    <rect x="184" y="378" width="432" height="44" rx="4"/>
+    <rect x="234" y="334" width="332" height="44" rx="4"/>
+    <rect x="284" y="290" width="232" height="44" rx="4"/>
+    <!-- Stupas -->
+    <path d="M362 290 C362 238, 385 215, 400 185 C415 215, 438 238, 438 290 Z"/>
+    <rect x="394" y="148" width="12" height="44" rx="4"/>
+    <path d="M300 290 C300 264, 310 250, 318 234 C326 250, 336 264, 336 290 Z"/>
+    <path d="M464 290 C464 264, 474 250, 482 234 C490 250, 500 264, 500 290 Z"/>
+    <path d="M244 334 C244 312, 252 302, 258 290 C264 302, 272 312, 272 334 Z"/>
+    <path d="M528 334 C528 312, 536 302, 542 290 C548 302, 556 312, 556 334 Z"/>
+  </g>
+  <!-- Highlight trim lines on terraces -->
+  <g stroke="#FDE68A" stroke-width="2" opacity="0.55">
+    <line x1="146" y1="426" x2="654" y2="426"/>
+    <line x1="192" y1="382" x2="608" y2="382"/>
+    <line x1="242" y1="338" x2="558" y2="338"/>
+    <line x1="292" y1="294" x2="508" y2="294"/>
+  </g>
+  <!-- Timeline ribbon below -->
+  <g transform="translate(140, 512)">
+    <line x1="0" y1="0" x2="520" y2="0" stroke="#78350F" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="65" cy="0" r="8" fill="#78350F"/>
+    <circle cx="195" cy="0" r="8" fill="#B45309"/>
+    <circle cx="325" cy="0" r="8" fill="#D97706"/>
+    <circle cx="455" cy="0" r="8" fill="#78350F"/>
+  </g>
+  <rect x="34" y="34" width="128" height="34" rx="8" fill="#78350F" opacity="0.12"/>
+  <text x="98" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6" fill="#78350F">SEJARAH</text>
+</svg>

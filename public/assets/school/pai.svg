@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#065F46"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Graceful geometric arch -->
+  <path d="M180 540 L180 265 C180 140, 320 110, 400 55 C480 110, 620 140, 620 265 L620 540 Z" fill="#047857" stroke="url(#gold)" stroke-width="4"/>
+  <!-- Eight-point geometric star -->
+  <g transform="translate(400, 195)">
+    <rect x="-36" y="-36" width="72" height="72" fill="none" stroke="#FDE68A" stroke-width="3" opacity="0.9"/>
+    <rect x="-36" y="-36" width="72" height="72" fill="none" stroke="#FDE68A" stroke-width="3" transform="rotate(45)" opacity="0.9"/>
+    <circle cx="0" cy="0" r="14" fill="url(#gold)"/>
+  </g>
+  <!-- Open book on rehal wooden stand -->
+  <g transform="translate(230, 330)">
+    <!-- Rehal stand -->
+    <path d="M68 158 L170 78 L272 158" fill="none" stroke="#B45309" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88 158 L170 96 L252 158" fill="none" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+    <!-- Open mushaf pages -->
+    <path d="M170 116 C125 96, 65 96, 20 112 L42 18 C85 4, 130 6, 170 28 Z" fill="#FFFBEB" stroke="#D97706" stroke-width="3"/>
+    <path d="M170 116 C215 96, 275 96, 320 112 L298 18 C255 4, 210 6, 170 28 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+    <line x1="170" y1="28" x2="170" y2="116" stroke="#B45309" stroke-width="3"/>
+    <line x1="60" y1="42" x2="145" y2="48" stroke="#065F46" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <line x1="56" y1="62" x2="142" y2="68" stroke="#065F46" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <line x1="52" y1="82" x2="138" y2="88" stroke="#065F46" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <line x1="195" y1="48" x2="280" y2="42" stroke="#065F46" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <line x1="198" y1="68" x2="284" y2="62" stroke="#065F46" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <line x1="202" y1="88" x2="288" y2="82" stroke="#065F46" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <!-- Hanging lantern accents -->
+  <line x1="115" y1="0" x2="115" y2="130" stroke="#FDE68A" stroke-width="2" opacity="0.6"/>
+  <path d="M98 130 L132 130 L124 166 L106 166 Z" fill="#FDE68A" opacity="0.8"/>
+  <line x1="685" y1="0" x2="685" y2="110" stroke="#FDE68A" stroke-width="2" opacity="0.6"/>
+  <path d="M668 110 L702 110 L694 146 L676 146 Z" fill="#FDE68A" opacity="0.8"/>
+  <rect x="34" y="34" width="178" height="34" rx="8" fill="#FFFFFF" opacity="0.14"/>
+  <text x="123" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6" fill="#FEF3C7">AGAMA ISLAM (PAI)</text>
+</svg>

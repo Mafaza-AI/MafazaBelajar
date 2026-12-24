@@ -1,0 +1,8 @@
+{
+  "name": "MafazaBelajar",
+  "description": "Pembaca dan penilai kualitas visual gambar yang mengubah hasil analisis menjadi prompt AI siap pakai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
