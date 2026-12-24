@@ -448,7 +448,7 @@ export function AnalysisView({
                     {copiedKey === 'main' ? (
                       <>
                         <Check className="h-3.5 w-3.5" />
-                        <span>Tersalin</span>
+                        <span className="tersalin">Tersalin</span>
                       </>
                     ) : (
                       <>
@@ -490,7 +490,7 @@ export function AnalysisView({
                     {copiedKey === 'enhanced' ? (
                       <>
                         <Check className="h-3.5 w-3.5 text-[#F5C451]" />
-                        <span>Tersalin</span>
+                        <span className="tersalin">Tersalin</span>
                       </>
                     ) : (
                       <>
@@ -525,7 +525,7 @@ export function AnalysisView({
                       onClick={() => copyText('short', shortValue)}
                       className="text-xs font-medium text-[#F5C451] hover:underline cursor-pointer"
                     >
-                      {copiedKey === 'short' ? 'Tersalin' : 'Salin'}
+                      {copiedKey === 'short' ? <span className="tersalin">Tersalin</span> : 'Salin'}
                     </button>
                   </div>
                   <p className="rounded-lg border border-zinc-200 bg-white p-3.5 font-mono text-xs leading-relaxed text-zinc-800">
@@ -541,7 +541,7 @@ export function AnalysisView({
                       onClick={() => copyText('negative', negativeValue)}
                       className="text-xs font-medium text-[#F5C451] hover:underline cursor-pointer"
                     >
-                      {copiedKey === 'negative' ? 'Tersalin' : 'Salin'}
+                      {copiedKey === 'negative' ? <span className="tersalin">Tersalin</span> : 'Salin'}
                     </button>
                   </div>
                   <p className="rounded-lg border border-zinc-200 bg-white p-3.5 font-mono text-xs leading-relaxed text-zinc-600">

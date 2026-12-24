@@ -1133,7 +1133,7 @@ export function VideoPromptView({
                       {copiedKey === 'all-video' ? (
                         <>
                           <Check className="h-3.5 w-3.5 text-[#F5C451]" />
-                          <span>Tersalin</span>
+                          <span className="tersalin">Tersalin</span>
                         </>
                       ) : (
                         <>
@@ -1204,7 +1204,7 @@ export function VideoPromptView({
                             {copiedKey === copyKey ? (
                               <>
                                 <Check className="h-3.5 w-3.5" />
-                                <span>Tersalin</span>
+                                <span className="tersalin">Tersalin</span>
                               </>
                             ) : (
                               <>

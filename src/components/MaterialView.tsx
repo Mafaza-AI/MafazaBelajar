@@ -461,7 +461,7 @@ export function MaterialView({
                       {copiedKey === 'mat-main' ? (
                         <>
                           <Check className="h-3.5 w-3.5" />
-                          <span>Tersalin</span>
+                          <span className="tersalin">Tersalin</span>
                         </>
                       ) : (
                         <>
@@ -505,7 +505,7 @@ export function MaterialView({
                       {copiedKey === 'mat-visual' ? (
                         <>
                           <Check className="h-3.5 w-3.5 text-[#F5C451]" />
-                          <span>Tersalin</span>
+                          <span className="tersalin">Tersalin</span>
                         </>
                       ) : (
                         <>
@@ -549,7 +549,7 @@ export function MaterialView({
                       {copiedKey === 'mat-teaching' ? (
                         <>
                           <Check className="h-3.5 w-3.5 text-[#F5C451]" />
-                          <span>Tersalin</span>
+                          <span className="tersalin">Tersalin</span>
                         </>
                       ) : (
                         <>
@@ -584,7 +584,7 @@ export function MaterialView({
                         onClick={() => copyText('mat-short', shortVal)}
                         className="text-xs font-medium text-[#F5C451] hover:underline cursor-pointer"
                       >
-                        {copiedKey === 'mat-short' ? 'Tersalin' : 'Salin'}
+                        {copiedKey === 'mat-short' ? <span className="tersalin">Tersalin</span> : 'Salin'}
                       </button>
                     </div>
                     <p className="rounded-lg border border-zinc-200 bg-white p-3.5 font-mono text-xs leading-relaxed text-zinc-800">
@@ -600,7 +600,7 @@ export function MaterialView({
                         onClick={() => copyText('mat-neg', negativeVal)}
                         className="text-xs font-medium text-[#F5C451] hover:underline cursor-pointer"
                       >
-                        {copiedKey === 'mat-neg' ? 'Tersalin' : 'Salin'}
+                        {copiedKey === 'mat-neg' ? <span className="tersalin">Tersalin</span> : 'Salin'}
                       </button>
                     </div>
                     <p className="rounded-lg border border-zinc-200 bg-white p-3.5 font-mono text-xs leading-relaxed text-zinc-600">
