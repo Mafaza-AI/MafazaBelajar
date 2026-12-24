@@ -269,7 +269,7 @@ export function MaterialView({
     return (
       <main className="mx-auto max-w-none px-6 py-8 lg:px-10 lg:py-12">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start lg:gap-12">
-          <aside className="lg:col-span-4 lg:sticky lg:top-24">
+          <aside className="lg:col-span-4 lg:sticky lg:top-6">
             <div className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
               {previewDataUrl ? (
                 <button
