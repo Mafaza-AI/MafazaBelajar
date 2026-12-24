@@ -126,7 +126,6 @@ input:not([type="checkbox"]):not([type="range"]):hover {
 
 /* animasi saat prompt berhasil disalin */
 button:has(.tersalin) {
-  position: relative;
   background-color: #10b981 !important;
   border-color: #10b981 !important;
   color: #04241a !important;

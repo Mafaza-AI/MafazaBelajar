@@ -1,3 +1,4 @@
+import { salinTeks } from '../utils/copy';
 import { apiFetch } from '../utils/apiKey';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
@@ -299,7 +300,7 @@ export function VideoPromptView({
 
   const copyText = async (key: string, text: string) => {
     try {
-      await navigator.clipboard.writeText(text);
+      await salinTeks(text);
       setCopiedKey(key);
       window.setTimeout(() => {
         setCopiedKey((curr) => (curr === key ? null : curr));
