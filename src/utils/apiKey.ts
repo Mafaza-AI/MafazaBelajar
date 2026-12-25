@@ -1,3 +1,5 @@
+import { modeManual, punyaModeManual } from './manual';
+
 const KEY = 'mafazabelajar_gemini_key';
 
 export const API_KEY_EVENT = 'mafazabelajar:api-key';
@@ -31,7 +33,7 @@ export function setApiKey(value: string, remember: boolean): boolean {
   }
 }
 
-export function apiFetch(url: string, init: RequestInit = {}): Promise<Response> {
+function kirim(url: string, init: RequestInit): Promise<Response> {
   const headers = new Headers(init.headers);
   const key = getApiKey();
   if (key) headers.set('x-gemini-key', key);
@@ -39,4 +41,14 @@ export function apiFetch(url: string, init: RequestInit = {}): Promise<Response>
     return import('../static/localApi').then((m) => m.localApi(url, { ...init, headers }));
   }
   return fetch(url, { ...init, headers });
+}
+
+export async function apiFetch(url: string, init: RequestInit = {}): Promise<Response> {
+  if (!punyaModeManual(url)) return kirim(url, init);
+  if (!getApiKey()) return modeManual(url, init, 'API key belum diisi.');
+  const response = await kirim(url, init);
+  if (response.status === 429) {
+    return modeManual(url, init, 'Kuota API key habis atau sedang dibatasi.');
+  }
+  return response;
 }

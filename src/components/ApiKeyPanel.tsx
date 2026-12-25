@@ -28,6 +28,9 @@ export function ApiKeyPanel() {
           ? 'Key dikirim langsung dari browser Anda ke Google.'
           : 'Key dikirim lewat server aplikasi ini untuk memanggil Gemini dan tidak disimpan di server.'}
       </p>
+      <p className="mt-1 text-xs text-zinc-600">
+        Tanpa key, menu Karakter, Lokasi, dan Baca Materi menampilkan form isian manual.
+      </p>
       <div className="mt-3 flex flex-col gap-2 sm:flex-row">
         <input
           type="password"

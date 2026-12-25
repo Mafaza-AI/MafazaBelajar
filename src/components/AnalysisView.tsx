@@ -92,7 +92,9 @@ export function AnalysisView({
     const content = [
       `MafazaBelajar — ${result.title}`,
       `Kategori: ${result.category}`,
-      `Skor Keseluruhan: ${result.overallScore}/100 (${result.gradeLabel})`,
+      result.scores.length
+        ? `Skor Keseluruhan: ${result.overallScore}/100 (${result.gradeLabel})`
+        : 'Skor: tidak dinilai (mode manual)',
       `Target Generator: ${targetLabel}`,
       `Rasio Aspek: ${meta.aspectRatio} (${meta.width}x${meta.height})`,
       '',
@@ -338,6 +340,7 @@ export function AnalysisView({
               </h1>
             </div>
 
+            {result.scores.length > 0 && (
             <div className="flex items-baseline gap-2.5 shrink-0">
               <span
                 className={`font-serif text-5xl font-medium leading-none tabular-nums ${overallColor.text}`}
@@ -351,6 +354,7 @@ export function AnalysisView({
                 </p>
               </div>
             </div>
+            )}
           </div>
 
           <p className="mt-6 text-[15px] leading-relaxed text-zinc-700">{result.summary}</p>

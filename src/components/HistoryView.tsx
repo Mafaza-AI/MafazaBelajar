@@ -362,7 +362,7 @@ export function HistoryView({
                             <span
                               className={`font-mono text-sm font-semibold tabular-nums shrink-0 ${tone.text}`}
                             >
-                              {item.result.overallScore}
+                              {item.result.scores.length ? item.result.overallScore : 'Manual'}
                             </span>
                           </div>
                           <h3 className="mt-1.5 font-display text-base font-semibold text-zinc-950 group-hover:text-[#F5C451] transition-colors">

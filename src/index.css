@@ -223,3 +223,39 @@ input:not([type="checkbox"]):not([type="radio"]):not([type="range"]) {
     padding-left: 3rem;
   }
 }
+
+/* form mode manual */
+.form-manual {
+  margin: auto;
+  width: min(36rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  border: 1px solid #1e2a44;
+  border-radius: 1rem;
+  background: #0b1224;
+  color: #e8edf7;
+  padding: 1.25rem;
+}
+.form-manual::backdrop { background: rgba(0, 0, 0, 0.7); }
+.form-manual h2 { font-size: 1.125rem; font-weight: 700; }
+.form-manual p { margin: 0.25rem 0 0.75rem; font-size: 0.8125rem; color: #fcd34d; }
+.form-manual label { display: block; margin-top: 0.75rem; font-size: 0.8125rem; font-weight: 600; }
+.form-manual input,
+.form-manual textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.25rem;
+  border: 1px solid #2d3b5c;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-weight: 400;
+}
+.form-manual div { display: flex; justify-content: flex-end; gap: 0.5rem; margin-top: 1rem; }
+.form-manual button {
+  border: 1px solid #2d3b5c;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.form-manual button[type="submit"] { background: #f5c451; border-color: #f5c451; color: #1a1304; }
